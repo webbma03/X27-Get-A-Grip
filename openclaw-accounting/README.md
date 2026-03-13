@@ -66,7 +66,7 @@ openclaw-accounting/
 ### Install from this repo
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/openclaw-accounting.git
+git clone https://github.com/webbma03/X27-Get-A-Grip.git
 ```
 
 Then upload the folder or `SKILL.md` to Claude per the instructions above.
