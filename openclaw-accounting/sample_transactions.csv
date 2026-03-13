@@ -1,0 +1,21 @@
+date,reference,description,account_code,debit,credit,vat_code,net_amount,vat_amount,notes
+2025-01-05,SI-2025-001,Invoice to ACME Corp — consulting Jan,1100,1200.00,,S,1000.00,200.00,Sales invoice raised
+2025-01-05,SI-2025-001,Invoice to ACME Corp — consulting Jan,4010,,1000.00,S,1000.00,0.00,Sales revenue net
+2025-01-05,SI-2025-001,Invoice to ACME Corp — consulting Jan,2205,,200.00,S,0.00,200.00,VAT output
+2025-01-10,PI-2025-001,AWS hosting Jan,6220,300.00,,S,250.00,50.00,Monthly hosting
+2025-01-10,PI-2025-001,AWS hosting Jan — VAT,1300,50.00,,S,0.00,50.00,Input VAT
+2025-01-10,PI-2025-001,AWS hosting Jan — AP,2000,,300.00,S,250.00,50.00,Trade creditor
+2025-01-15,BR-2025-001,ACME Corp payment — SI-2025-001,1000,1200.00,,,,,Bank receipt
+2025-01-15,BR-2025-001,ACME Corp payment — clear AR,1100,,1200.00,,,,,Clear debtor
+2025-01-20,BP-2025-001,AWS invoice payment,2000,300.00,,,,,Clear creditor
+2025-01-20,BP-2025-001,AWS invoice payment — bank,1000,,300.00,,,,,Bank payment
+2025-01-22,JNL-2025-01-001,Payroll Jan — gross wages,6100,3500.00,,O,3500.00,0.00,Gross salary
+2025-01-22,JNL-2025-01-001,Payroll Jan — PAYE,2310,,700.00,O,,,Income tax payable
+2025-01-22,JNL-2025-01-001,Payroll Jan — employee NI,2320,,280.00,O,,,Employee NI payable
+2025-01-22,JNL-2025-01-001,Payroll Jan — net pay,1000,,2520.00,O,,,Net wages paid
+2025-01-22,JNL-2025-01-002,Employer NI Jan,6110,384.00,,O,384.00,0.00,Employer NI
+2025-01-22,JNL-2025-01-002,Employer NI Jan — payable,2330,,384.00,O,,,Employer NI payable
+2025-01-31,DEP-2025-01,Depreciation — IT hardware Jan,7030,83.33,,O,,,Monthly dep (£1000/12m)
+2025-01-31,DEP-2025-01,Accumulated dep — IT hardware,160,,83.33,O,,,
+2025-01-31,ACR-2025-01-001,Accrual — accountancy Q1,6400,500.00,,E,500.00,0.00,Fee not yet invoiced
+2025-01-31,ACR-2025-01-001,Accruals creditor,2010,,500.00,E,,,
