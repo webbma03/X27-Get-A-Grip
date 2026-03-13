@@ -4,6 +4,9 @@
 
 A complete, professional-grade accounting and bookkeeping skill for use with Claude AI (claude.ai custom skills). Covers everything a qualified bookkeeper, management accountant, or finance specialist uses — from double-entry journals to VAT returns to financial statement production.
 
+> **Before using:** Update account codes and tax thresholds in
+> `references/` to match your entity. UK defaults are provided.
+
 ---
 
 ## What This Skill Does
